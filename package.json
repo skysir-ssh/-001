@@ -1,0 +1,25 @@
+{
+  "name": "bitable-local-print-plugin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "飞书多维表格边栏插件：读取表格数据，调起本地系统打印，支持明细清单与单据套打",
+  "type": "module",
+  "output": "dist",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@lark-base-open/js-sdk": "^1.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.5"
+  }
+}

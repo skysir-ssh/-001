@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+
+# 日志
+*.log
+npm-debug.log*
+
+# TS 增量构建缓存
+*.tsbuildinfo
+
+# 编辑器/系统
+.DS_Store
+.vscode/
+.idea/
+
+# 注意：按多维表格上架规范，dist/ 构建产物需要随仓库提交，此处不要忽略 dist
