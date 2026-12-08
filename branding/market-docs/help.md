@@ -51,3 +51,5 @@
 ## 联系与反馈
 
 使用中如遇到问题，或需要定制公司抬头、Logo、标签尺寸等打印模板，可通过开发者邮箱联系：shensihong@xinqiaodigital.com。
+
+用户也可加入用户反馈飞书群「表格本地打印反馈群」反馈问题，入群链接：https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=db5k8177-f980-45de-ad53-064b2099ded0
